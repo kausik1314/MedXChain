@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Lint logs
+lint_*.txt
+lint_*.log
+lint_output*.txt
+
